@@ -25,7 +25,7 @@ esp_bootloader_esp_idf::esp_app_desc!();
 #[allow(
     clippy::large_stack_frames,
     reason = "it's not unusual to allocate larger buffers etc. in main"
-)] 
+)]
 #[main]
 fn main() -> ! {
     // generator version: 2.0.0
