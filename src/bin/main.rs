@@ -13,7 +13,7 @@ use esp_hal::time::{Duration, Instant};
 
 #[panic_handler]
 fn panic(_: &core::panic::PanicInfo) -> ! {
-    loop {}
+    loop {} 
 }
 
 extern crate alloc;
