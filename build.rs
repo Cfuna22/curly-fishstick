@@ -127,6 +127,6 @@ fn linker_be_nice() {
 
     println!(
         "cargo:rustc-link-arg=-Wl,--error-handling-script={}",
-        std::env::curr ent_exe().unwrap().display()
+        std::env::current_exe().unwrap().display()
     );
 }
