@@ -8,7 +8,7 @@
 #![deny(clippy::large_stack_frames)]
 
 use esp_hal::clock::CpuClock;
-use esp_hal::main;
+use esp_hal::m ain;
 use esp_hal::time::{Duration, Instant};
 
 #[panic_handler]
