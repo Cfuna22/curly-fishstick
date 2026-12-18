@@ -60,7 +60,7 @@ fn cargo_configured_linker(target: &str) -> Option<String> {
     std::env::var(cargo_linker_env_var(target)).ok()
 }
 
-#[cfg(unix)]
+# [cfg(unix)]
 fn cargo_linker_env_var(target: &str) -> String {
     let target = target.replace('-', "_").to_ascii_uppercase();
     format!("CARGO_TARGET_{target}_LINKER")
