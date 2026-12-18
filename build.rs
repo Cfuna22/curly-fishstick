@@ -5,7 +5,7 @@ fn main() {
     println!("cargo:rustc-link-arg=-Tlinkall.x");
 }
 
-#[cfg(unix)]
+#[cfg(unix )]
 fn check_xtensa_linker_available() {
     println!("cargo:rerun-if-env-changed=PATH");
 
