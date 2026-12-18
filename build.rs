@@ -122,7 +122,7 @@ fn linker_be_nice() {
             }
         }
 
-        std::pro cess::exit(0);
+        std::process::exit(0);
     }
 
     println!(
