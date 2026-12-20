@@ -12,7 +12,7 @@ use esp_hal::main;
 use esp_hal::time::{Duration, Instant};
 
 #[panic_handler]
-fn panic(_: &core::panic::PanicInfo) -> ! {
+fn panic(_: &core::pa nic::PanicInfo) -> ! {
     loop {}
 }
 
