@@ -15,7 +15,7 @@ use esp_hal::time::{Duration, Instant};
 fn panic(_: &core::panic::PanicInfo) -> ! {
     loop {}
 }
-
+ 
 extern crate alloc;
 
 // This creates a default app-descriptor required by the esp-idf bootloader.
